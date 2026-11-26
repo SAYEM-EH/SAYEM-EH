@@ -1,125 +1,170 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=SAYEM-EH&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Cyber%20Security%20%7C%20Penetration%20Tester%20%7C%20Red%20Teamer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<div align="center">
 
+<img src="https://github.com/SAYEM-EH/own-access/blob/main/assets/kurox-profile-banner.gif" alt="Animated SAYEM-EH — KuroX Protocol cyberpunk banner" width="100%" />
 
-## About Me
+<br>
 
-I'm **[SAYEM-EH](https://medium.com/@sayemeh)** — Penetration Tester & Web Application Security Researcher On my way to becoming a full-fledged Cybersecurity Specialist and Offensive.
+![KuroX Neon Pulse](https://readmeforge.natrajx.in/api/text-anim?text=S4YEM.7KuroX+%E2%80%A2+KUROX+PROTOCOL+%E2%80%A2+ACCESS+GRANTED&effect=neon-flicker&metal=aurora&width=800&size=24&theme=dark)
 
-"Technology has always been my playground. From red teaming and offensive security to real-world attack simulation and vulnerability research — I thrive on thinking like an adversary to strengthen defenses, expose weaknesses, and build a more resilient digital world."
+[![Medium](https://img.shields.io/badge/Medium-Research-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sayemeh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahadadhossainsayem/)
+[![GitHub](https://img.shields.io/badge/GitHub-SAYEM--EH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SAYEM-EH)
+
+**Think like an adversary. Build like an engineer. Secure like a professional.**
+
+</div>
+
+---
+
+## `whoami`
+
+```bash
+┌──(SAYEM-EH㉿KuroXSEC)-[~/offensive-security]
+└─$ whoami
+SAYEM-EH
+```
+
+I'm **SAYEM-EH**, a cybersecurity learner and offensive security enthusiast focused on **web application security, API security, penetration testing, and vulnerability research**.
+
+I learn by investigating how applications work, identifying weaknesses in authorized environments, validating security impact, and documenting clear remediation advice.
+
+> Every system has a story. Every vulnerability teaches a lesson.
 
 <details>
-  <summary><b>More About Me</b></summary>
+<summary><b>Profile Details</b></summary>
 
-- *Name*: SAYEM-EH
-- *Location*: Earth  
-- *Roles*: Offensive Security Enthusiast | Red Team Operator | Penetration Tester | Ethical Hacker
-- *Skilled in*:  Red Teaming, Web Application Security, Network Pentesting, Vulnerability Research, Security Automation
-- *Focused on*: Advanced Offensive Security, Red Team Tradecraft, Internal Network Operations, Cloud & Web3 Security
-- *Currently Learning*: Everything cybersecurity-related Adversary Emulation, Attack Surface Analysis, Active Directory Security, Web Exploitation & Security Assessments
+<br>
+
+| Field | Details |
+|---|---|
+| Handle | SAYEM-EH |
+| Cyber Identity | S4YEM.7KuroX |
+| Focus | Web & API Security |
+| Interests | Bug Bounty, Pentesting, Red Teaming |
+| Currently Learning | Attack Surface Analysis, Active Directory, Exploit Development |
+| Mission | Grow into a skilled Offensive Security Specialist |
+
 </details>
- 
-
-<br>
-
-
----
-<h2 id="present_status"> Current Operations </h2>
-
-<img width="32.3%" align="right" src="https://github.com/sayemjod444/iamge-up/blob/main/8269019_3878182.jpg">
-
-➤ Studying Red Team Operations & Real-World Attack Simulation.
-
-➤ Researching Web Security, Offensive Techniques & Exploit Development.
-
-➤ Building custom security tools and automation frameworks.
-
-➤ Learning Active Directory Exploitation, Lateral Movement & Post-Exploitation.
-
-➤ Contributing to Open Source Security Projects and Community Initiatives.
-
-➤ Constantly improving offensive tradecraft and adversarial thinking.
-
-⚔️ Mission: Journey to Becoming a Skilled Red Team Operator & Offensive Security Specialist.
-
 
 ---
 
-## 👨🏻‍💻 Weaponized Arsenal
+## `operations.log`
 
-<br>
+<img align="right" width="30%" src="https://github.com/sayemjod444/iamge-up/blob/main/8269019_3878182.jpg" alt="Cybersecurity themed profile artwork" />
 
-<div style="border: 2px solid #22F700; border-radius: 10px; padding: 20px; margin-bottom: 20px;">
-  <div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-      <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&color=000000" alt="Burp Suite" />
-      <img src="https://img.shields.io/badge/Metasploit-008C8C?style=for-the-badge&logo=metasploit&color=000000" alt="Metasploit" />
-      <img src="https://img.shields.io/badge/Wireshark-009639?style=for-the-badge&logo=wireshark&color=000000" alt="Wireshark" />
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&color=000000" alt="Bash" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&color=000000" alt="Python" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&color=000000" alt="Linux" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&color=000000" alt="Go" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&color=000000" alt="Git" />
-      <img src="https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&color=000000" alt="Debian" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&color=000000" alt="Docker" />
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&color=000000" alt="Flutter" />
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&color=000000" alt="C" />
-      <img src="https://img.shields.io/badge/C%2B%2B-F34B7F?style=for-the-badge&logo=c%2B%2B&color=000000" alt="C++" />
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&color=000000" alt="Java" />
-      <img src="https://img.shields.io/badge/HTML5-5D4B6C?style=for-the-badge&logo=html5&color=000000" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-2965F1?style=for-the-badge&logo=css3&color=000000" alt="CSS3" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&color=000000" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/BlackArch-0A0A0A?style=for-the-badge&logo=blackarch&color=000000" alt="BlackArch" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&color=000000" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/ExpressJS-000000?style=for-the-badge&logo=express&color=000000" alt="ExpressJS" />
-      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&color=000000" alt="React" />
-      <img src="https://img.shields.io/badge/Parrot_OS-2E8E8F?style=for-the-badge&logo=parrot&color=000000" alt="Parrot OS" />
-      <img src="https://img.shields.io/badge/Node.js-8CC84C?style=for-the-badge&logo=node.js&color=000000" alt="NodeJS" />
-      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&color=000000" alt="Ubuntu" />
-      <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&color=000000" alt="Kali Linux" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&color=000000" alt="VS Code" />
-  </div>
-</div>
+```text
+[+] Web application security research
+[+] API authorization testing
+[+] Attack surface mapping
+[+] Authorized lab exploitation
+[+] Security tooling & automation
+[+] Technical write-ups and reporting
+```
 
+- Practicing web and API security testing in authorized labs.
+- Studying authentication, session management, and access control.
+- Exploring reconnaissance and attack surface discovery.
+- Learning Active Directory and internal network security.
+- Building small tools to improve repeatable security workflows.
 
- **<h3 align="left">GitHub Stats</h3>**
+**Current objective:** Build strong fundamentals through consistent, hands-on research.
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sushilmagare10&theme=react&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=false&count_private=true&line_height=23" alt="GitHub stats Card" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=sushilmagare10&theme=react&hide_border=false&date_format=M+j%5B%2C+Y%5D&mode=daily&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&card_height=200" alt="GitHub streak Card" />
-</p>
+<br clear="right"/>
 
-<br/>
+---
 
-<div>
-  
-![System Loading 100%](https://readmeforge.natrajx.in/api/progress-bar?label=System+Loading&value=100&metal=aurora&style=metallic&width=800&theme=dark)
-  
-![Terminal](https://readmeforge.natrajx.in/api/terminal?title=profile.sh&lines=%24+whoami%7CS4YEM+.7KuroX%7C%24+echo+%24STACK%7CPenetration+Tester%C2%B7+Network+%C2%B7+Web+%C2%B7+System%7C%24+cat+Kurox+Protocol.txt%7C+Open+Source+%C2%B7+Script+%C2%B7+Built+for+breaking+limits&theme=dark&metal=obsidian&width=1000&align=center)
-
-</div>
-
+## `research.map` — Focus Areas
 
 <div align="center">
 
-## Find Me Around the Web
+<img src="https://img.shields.io/badge/WEB-APPLICATION-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/API-SECURITY-00C2FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BUG-BOUNTY-22C55E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RED-TEAMING-F97316?style=for-the-badge" />
 
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sayemeh)
-[![Telegram](https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/)
+</div>
 
+| Domain | Topics I study |
+|---|---|
+| Web Security | XSS, SQLi, SSRF, access control, business logic |
+| API Security | BOLA/IDOR, JWT, REST, GraphQL, authorization |
+| Recon | Subdomains, endpoints, JavaScript analysis, asset discovery |
+| Network | Enumeration, service exposure, traffic analysis |
+| Security Engineering | Python, Bash, automation, secure coding |
 
-## Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/shahadadhossainsayem/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://github.com/https://github.com/SAYEM-EH" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a></p>
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
+## `toolbox.sh` — Tools I Practice With
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,python,go,git,docker,js,html,css,nodejs,react,mongodb,vscode&theme=dark" alt="Linux, Kali, Bash, Python, Go, Git, Docker, JavaScript, HTML, CSS, Node.js, React, MongoDB and VS Code" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white" />
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Nuclei-6E40C9?style=for-the-badge&logo=target&logoColor=white" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+
+</div>
+
+---
+
+## `projects/` — KuroX Lab
+
+| Project | What it is |
+|---|---|
+| **KuroXSEC** | Personal cybersecurity identity and terminal environment |
+| **p7KuroX** | AI-assisted bug bounty research dashboard |
+| **KuroX: Phantom Script** | XSS and web security practice lab |
+| **7KuroXshop** | Intentionally vulnerable e-commerce training lab |
+| **KuroX-Recon** | Reconnaissance workflow and research toolkit |
+
+*Project availability and features may change as development continues.*
+
+---
+
+## `github --stats`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SAYEM-EH&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub profile statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=SAYEM-EH&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 <br>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAYEM-EH&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SAYEM-EH&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
+
 </div>
 
-![Kurox Protocol • Sayem.p7x • Error 404](https://readmeforge.natrajx.in/api/text-anim?text=Kurox+Protocol+%E2%80%A2+Sayem.p7x+%E2%80%A2+Error+404&effect=neon-flicker&metal=aurora&width=606&size=28&theme=light)
+---
 
+## `connect.sh`
+
+<div align="center">
+
+[![Medium](https://img.shields.io/badge/Medium-Read_Research-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sayemeh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahadadhossainsayem/)
+[![GitHub](https://img.shields.io/badge/GitHub-Code_&_Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SAYEM-EH)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=140&color=0:050505,50:30105C,100:00C2FF&section=footer&animation=twinkling" width="100%" />
+
+### `KUROX PROTOCOL // S4YEM.7KuroX`
+
+**The mission never ends. The attack surface never sleeps.**
+
+<sub>Research • Learn • Build • Secure</sub>
+
+</div>
