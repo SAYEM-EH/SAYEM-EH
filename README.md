@@ -4,8 +4,6 @@
 
 <br>
 
-![KuroX Neon Pulse](https://readmeforge.natrajx.in/api/text-anim?text=S4YEM.7KuroX+%E2%80%A2+KUROX+PROTOCOL+%E2%80%A2+ACCESS+GRANTED&effect=neon-flicker&metal=aurora&width=800&size=24&theme=dark)
-
 [![Medium](https://img.shields.io/badge/Medium-Research-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sayemeh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahadadhossainsayem/)
 [![GitHub](https://img.shields.io/badge/GitHub-SAYEM--EH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SAYEM-EH)
